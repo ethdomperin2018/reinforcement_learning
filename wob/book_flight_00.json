@@ -1,0 +1,86 @@
+{
+"book-flight":{
+      "Description":"\"type\": Type a string via the keyboard, \"press\": Press a key on the keyboard, including \"enter\", \"space\", \"tab\", \"click\": Press click.\n",
+      "Specifier":[
+         "Task: Book the cheapest round trip flight from: Hartford, CT to: TVC departing on 10/09/2023 and returning on 15/09/2023.\n State:\n<li> Stays-- input element index = 0</li-- input element index = 0\n<li> Flights-- input element index = 1</li-- input element index = 1\n<li> Car rentals-- input element index = 2</li-- input element index = 2\n<li> Attractions-- input element index = 3</li-- input element index = 3\n<li> Airport taxis-- input element index = 4</li-- input element index = 4\n"
+        ],
+      "ObsFilterPrefix":[
+         [
+            "You are a web scraping agent which extracts the html elements according to examples"
+         ],
+         [
+            "You are a web scraping agent which filters the list of html elements to pick departure flights according to examples."
+         ],
+         [
+            "You are a web scraping agent which filters the list of html elements to pick departure flights according to examples."
+         ]
+      ],
+      "SubtaskReformation":
+        "You are a subtasker which divides a task into subtasks according to given examples.\n\nTask:\nBook the cheapest round trip flight from Hartford, CT to: TVC departing on 10/09/2023 and returning on 10/15/2023.\nSubtasks:\n1. `Choose the 'flight'.` \n2. `Type the flight from: 'Hartford, CT' to: 'TVC', 'type the departure date 10/09/2023', 'type the return date 10/15/2023', and finally 'press tab' and press 'enter'.` \n3. `Pick the cheapest departure flight from list and 'click'.` \n\nTask:\nBook the cheapest round trip flight from London to: Dubai departing on 11/08/2023 and returning on 11/15/2023.\nSubtasks:\n1. `Choose the 'flight'.` \n2. `Type the flight from: 'London' to: 'Dubai', 'type the departure date 11/08/2023', 'type the return date 11/15/2023', and finally 'press tab' and press 'enter'.` \n3. `Pick the cheapest departure flight from list and 'click'.` ",
+      "Demonstrations":[
+         [
+            {
+               "State":"<li> Stays-- input element index = 0</li-- input element index = 0\n<li> Flights-- input element index = 1</li-- input element index = 1\n<li> Car rentals-- input element index = 2</li-- input element index = 2\n<li> Attractions-- input element index = 3</li-- input element index = 3\n<li> Airport taxis-- input element index = 4</li-- input element index = 4",
+               "Observation":[
+                  "<li> Stays-- input element index = 0</li-- input element index = 0\n<li> Flights-- input element index = 1</li-- input element index = 1\n<li> Car rentals-- input element index = 2</li-- input element index = 2\n<li> Attractions-- input element index = 3</li-- input element index = 3\n<li> Airport taxis-- input element index = 4</li-- input element index = 4"
+               ],
+               "Reformation":"Choose the 'flight'",
+               "Plan":"1. `click <li> Flights-- input element index = 1</li-- input element index = 1`"
+            }
+         ],
+        [
+            {
+               "State":"<li> Stays-- input element index = 0</li-- input element index = 0\n<li> Flights-- input element index = 1</li-- input element index = 1\n<li> Car rentals-- input element index = 2</li-- input element index = 2\n<li> Attractions-- input element index = 3</li-- input element index = 3\n<li> Airport taxis-- input element index = 4</li-- input element index = 4\n<span> Where from?</span-- input element index = 5\n<span> Where to?</span-- input element index = 6",
+               "Observation":[
+                  "<span> Where from?</span-- input element index = 5\n<span> Where to?</span-- input element index = 6"
+               ],
+               "Reformation":"Click 'Where from?'",
+               "Plan":"1. `click <span> Where from?</span-- input element index = 5`"
+            }
+         ],
+        [
+            {
+               "State":"<input type=\"text\"Hartford</input>-- input element index = 0\n<input type=\"text\"Traverse City</input>-- input element index = 1\n<input type=\"text\"Departure</input>-- input element index = 2\n<input type=\"text\"Return</input>-- input element index = 3\n<input type=\"text\"Departure</input>-- input element index = 4\n<input type=\"text\"Return</input>-- input element index = 5\n<li> BDL–TVC-- input element index = 6</li-- input element index = 6\n<li> Choose return to Hartford-- input element index = 7</li-- input element index = 7\n<li> 12:24 PM  –  9:25 AM+1 Separate tickets AmericanOperated by Air Wisconsin as American Eagle 21 hr 1 min TVC–BDL 2 stops ORD, CLT 291 kg CO2 +39% emissions £501 round trip-- input element index = 8</li-- input element index = 8\n<li> 6:00 AM  –  12:05 PM Delta 6 hr 5 min TVC–BDL 1 stop 3 hr 18 min DTW 158 kg CO2 -24% emissions £692 round trip-- input element index = 9</li-- input element index = 9\n<li> 6:03 PM  –  11:36 PM DeltaOperated by Skywest DBA Delta Connection 5 hr 33 min TVC–BDL 1 stop 2 hr 40 min DTW – £692 round trip-- input element index = 10</li-- input element index = 10",
+               "Observation":[
+                  "<li> 12:24 PM  –  9:25 AM+1 Separate tickets AmericanOperated by Air Wisconsin as American Eagle 21 hr 1 min TVC–BDL 2 stops ORD, CLT 291 kg CO2 +39% emissions £501 round trip-- input element index = 8</li-- input element index = 8\n<li> 6:00 AM  –  12:05 PM Delta 6 hr 5 min TVC–BDL 1 stop 3 hr 18 min DTW 158 kg CO2 -24% emissions £692 round trip-- input element index = 9</li-- input element index = 9\n<li> 6:03 PM  –  11:36 PM DeltaOperated by Skywest DBA Delta Connection 5 hr 33 min TVC–BDL 1 stop 2 hr 40 min DTW – £692 round trip-- input element index = 10</li-- input element index = 10"
+               ],
+               "Reformation":"Pick the cheapest returning flight from list and `click`.",
+               "Plan":"1. `click <li> 12:24 PM  –  9:25 AM+1 Separate tickets AmericanOperated by Air Wisconsin as American Eagle 21 hr 1 min TVC–BDL 2 stops ORD, CLT 291 kg CO2 +39% emissions £501 round trip-- input element index = 8`"
+            },
+            {
+               "State":"<input type=\"text\"London</input>-- input element index = 0\n<input type=\"text\"Dubai</input>-- input element index = 1\n<input type=\"text\"Departure</input>-- input element index = 2\n<input type=\"text\"Return</input>-- input element index = 3\n<input type=\"text\"Departure</input>-- input element index = 4\n<input type=\"text\"Return</input>-- input element index = 5\n<li> LHR–DXB-- input element index = 6</li-- input element index = 6\n<li> Choose return to London-- input element index = 7</li-- input element index = 7\n<li> 9:55 PM  –  10:00 AM+1 Separate tickets booked together 16 hr 5 min DXB–LHR 1 stop 6 hr 45 min OTP 314 kg CO2 -12% emissions £283 round trip-- input element index = 8</li-- input element index = 8\n<li> 7:00 AM  –  2:45 PM Separate tickets booked together 11 hr 45 min DXB–LHR 1 stop 2 hr 30 min AMM 411 kg CO2 +16% emissions £362 round trip-- input element index = 9</li-- input element index = 9\n<li> 11:25 PM  –  6:25 AM+1 Separate tickets booked together 11 hr DXB–LHR 1 stop 2 hr 10 min DOH 466 kg CO2 +31% emissions £398 round trip-- input element index = 10</li-- input element index = 10",
+               "Observation":[
+                  "<li> 9:55 PM  –  10:00 AM+1 Separate tickets booked together 16 hr 5 min DXB–LHR 1 stop 6 hr 45 min OTP 314 kg CO2 -12% emissions £283 round trip-- input element index = 8</li-- input element index = 8\n<li> 7:00 AM  –  2:45 PM Separate tickets booked together 11 hr 45 min DXB–LHR 1 stop 2 hr 30 min AMM 411 kg CO2 +16% emissions £362 round trip-- input element index = 9</li-- input element index = 9\n<li> 11:25 PM  –  6:25 AM+1 Separate tickets booked together 11 hr DXB–LHR 1 stop 2 hr 10 min DOH 466 kg CO2 +31% emissions £398 round trip-- input element index = 10</li-- input element index = 10"
+               ],
+               "Reformation":"Pick the cheapest returning flight from list and `click`.",
+               "Plan":"1. `click <li> 9:55 PM  –  10:00 AM+1 Separate tickets booked together 16 hr 5 min DXB–LHR 1 stop 6 hr 45 min OTP 314 kg CO2 -12% emissions £283 round trip-- input element index = 8</li-- input element index = 8`"
+            },
+            {
+              "State":"<input type=\"text\"London</input>-- input element index = 0\n<input type=\"text\"Dubai</input>-- input element index = 1\n<input type=\"text\"Departure</input>-- input element index = 2\n<input type=\"text\"Return</input>-- input element index = 3\n<input type=\"text\"Departure</input>-- input element index = 4\n<input type=\"text\"Return</input>-- input element index = 5\n<li> LHR–DXB-- input element index = 6</li-- input element index = 6\n<li> Choose return to London-- input element index = 7</li-- input element index = 7\n<li> 9:55 PM  –  10:00 AM+1 Separate tickets booked together 16 hr 5 min DXB–LHR 1 stop 6 hr 45 min OTP 314 kg CO2 -12% emissions £283 round trip-- input element index = 8</li-- input element index = 8\n<li> 7:00 AM  –  2:45 PM Separate tickets booked together 11 hr 45 min DXB–LHR 1 stop 2 hr 30 min AMM 411 kg CO2 +16% emissions £362 round trip-- input element index = 9</li-- input element index = 9\n<li> 11:25 PM  –  6:25 AM+1 Separate tickets booked together 11 hr DXB–LHR 1 stop 2 hr 10 min DOH 466 kg CO2 +31% emissions £398 round trip-- input element index = 10</li-- input element index = 10",
+              "Observation":[
+                 "<li> 9:55 PM  –  10:00 AM+1 Separate tickets booked together 16 hr 5 min DXB–LHR 1 stop 6 hr 45 min OTP 314 kg CO2 -12% emissions £283 round trip-- input element index = 8</li-- input element index = 8\n<li> 7:00 AM  –  2:45 PM Separate tickets booked together 11 hr 45 min DXB–LHR 1 stop 2 hr 30 min AMM 411 kg CO2 +16% emissions £362 round trip-- input element index = 9</li-- input element index = 9\n<li> 11:25 PM  –  6:25 AM+1 Separate tickets booked together 11 hr DXB–LHR 1 stop 2 hr 10 min DOH 466 kg CO2 +31% emissions £398 round trip-- input element index = 10</li-- input element index = 10"
+              ],
+              "Reformation":"Pick the cheapest returning flight from list and `click`.",
+              "Plan":"1. `click <li> 9:55 PM  –  10:00 AM+1 Separate tickets booked together 16 hr 5 min DXB–LHR 1 stop 6 hr 45 min OTP 314 kg CO2 -12% emissions £283 round trip-- input element index = 8</li-- input element index = 8`"
+            },
+            {
+              "State":"<input type=\"text\"London</input>-- input element index = 0\n<input type=\"text\"Dubai</input>-- input element index = 1\n<input type=\"text\"Departure</input>-- input element index = 2\n<input type=\"text\"Return</input>-- input element index = 3\n<input type=\"text\"Departure</input>-- input element index = 4\n<input type=\"text\"Return</input>-- input element index = 5\n<li> LHR–DXB-- input element index = 6</li-- input element index = 6\n<li> Choose return to London-- input element index = 7</li-- input element index = 7\n<li> 9:55 PM  –  10:00 AM+1 Separate tickets booked together 16 hr 5 min DXB–LHR 1 stop 6 hr 45 min OTP 314 kg CO2 -12% emissions £283 round trip-- input element index = 8</li-- input element index = 8\n<li> 7:00 AM  –  2:45 PM Separate tickets booked together 11 hr 45 min DXB–LHR 1 stop 2 hr 30 min AMM 411 kg CO2 +16% emissions £362 round trip-- input element index = 9</li-- input element index = 9\n<li> 11:25 PM  –  6:25 AM+1 Separate tickets booked together 11 hr DXB–LHR 1 stop 2 hr 10 min DOH 466 kg CO2 +31% emissions £398 round trip-- input element index = 10</li-- input element index = 10",
+              "Observation":[
+                 "<li> 9:55 PM  –  10:00 AM+1 Separate tickets booked together 16 hr 5 min DXB–LHR 1 stop 6 hr 45 min OTP 314 kg CO2 -12% emissions £283 round trip-- input element index = 8</li-- input element index = 8\n<li> 7:00 AM  –  2:45 PM Separate tickets booked together 11 hr 45 min DXB–LHR 1 stop 2 hr 30 min AMM 411 kg CO2 +16% emissions £362 round trip-- input element index = 9</li-- input element index = 9\n<li> 11:25 PM  –  6:25 AM+1 Separate tickets booked together 11 hr DXB–LHR 1 stop 2 hr 10 min DOH 466 kg CO2 +31% emissions £398 round trip-- input element index = 10</li-- input element index = 10"
+              ],
+              "Reformation":"Pick the cheapest returning flight from list and `click`.",
+              "Plan":"1. `click <li> 9:55 PM  –  10:00 AM+1 Separate tickets booked together 16 hr 5 min DXB–LHR 1 stop 6 hr 45 min OTP 314 kg CO2 -12% emissions £283 round trip-- input element index = 8</li-- input element index = 8`"
+            },
+            {
+              "State":"<input type=\"text\"London</input>-- input element index = 0\n<input type=\"text\"Dubai</input>-- input element index = 1\n<input type=\"text\"Departure</input>-- input element index = 2\n<input type=\"text\"Return</input>-- input element index = 3\n<input type=\"text\"Departure</input>-- input element index = 4\n<input type=\"text\"Return</input>-- input element index = 5\n<li> LHR–DXB-- input element index = 6</li-- input element index = 6\n<li> Choose return to London-- input element index = 7</li-- input element index = 7\n<li> 9:55 PM  –  10:00 AM+1 Separate tickets booked together 16 hr 5 min DXB–LHR 1 stop 6 hr 45 min OTP 314 kg CO2 -12% emissions £283 round trip-- input element index = 8</li-- input element index = 8\n<li> 7:00 AM  –  2:45 PM Separate tickets booked together 11 hr 45 min DXB–LHR 1 stop 2 hr 30 min AMM 411 kg CO2 +16% emissions £362 round trip-- input element index = 9</li-- input element index = 9\n<li> 11:25 PM  –  6:25 AM+1 Separate tickets booked together 11 hr DXB–LHR 1 stop 2 hr 10 min DOH 466 kg CO2 +31% emissions £398 round trip-- input element index = 10</li-- input element index = 10",
+              "Observation":[
+                 "<li> 9:55 PM  –  10:00 AM+1 Separate tickets booked together 16 hr 5 min DXB–LHR 1 stop 6 hr 45 min OTP 314 kg CO2 -12% emissions £283 round trip-- input element index = 8</li-- input element index = 8\n<li> 7:00 AM  –  2:45 PM Separate tickets booked together 11 hr 45 min DXB–LHR 1 stop 2 hr 30 min AMM 411 kg CO2 +16% emissions £362 round trip-- input element index = 9</li-- input element index = 9\n<li> 11:25 PM  –  6:25 AM+1 Separate tickets booked together 11 hr DXB–LHR 1 stop 2 hr 10 min DOH 466 kg CO2 +31% emissions £398 round trip-- input element index = 10</li-- input element index = 10"
+              ],
+              "Reformation":"Pick the cheapest returning flight from list and `click`.",
+              "Plan":"1. `click <li> 9:55 PM  –  10:00 AM+1 Separate tickets booked together 16 hr 5 min DXB–LHR 1 stop 6 hr 45 min OTP 314 kg CO2 -12% emissions £283 round trip-- input element index = 8</li-- input element index = 8`"
+            }
+
+         ]
+      ]
+   }
+}

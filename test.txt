@@ -1,0 +1,38 @@
+//*[@id="ow72"]/div[1]/div/div/input
+
+//*[@id="i21"]/div[6]/div[2]/div[2]/div[1]/div/input
+
+
+
+"State": [
+{'name': where to,
+'role': combox}
+{'name': '',
+asdasad}
+.
+.
+.
+
+]
+
+LLM
+
+"Observation": [
+WebElement{'name': where to,
+{'name': where from,
+{'name': departure,
+..
+]
+
+LLM
+
+Plan:
+[
+1. Click first element   ---> self.driver.find_elements(By.TAG_NAME, "input")[0].clear()
+2. Type London  --- > self.driver.find_elements(By.TAG_NAME, "input")[0].send_keys("London")
+3. Press Enter
+4. Click second element
+
+5. Departure
+]
+

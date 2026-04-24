@@ -1,0 +1,231 @@
+INPUT:
+
+Task:
+Book the cheapest one-way flight from: Hartford, CT to: TVC on 10/05/2016.
+Subtasks:
+1. `Type the flight from: 'Hartford, CT' to: 'TVC', and select the date 10/05/2016 by clicking 'Prev' twice (October is two months before December) and click the date '5', and finally search. (For the airport code, you must use parentheses)`
+2. `Book the cheapest one-way flight by clicking the button with text 'Book flight for $xxx' where xxx is the price of the ticket.`
+
+Task:
+Book the shortest one-way flight from: Abilene, TX to: St Petersburg/Clearwater, FL on 10/15/2016.
+Subtasks:
+1. `Type the flight from: 'Abilene, TX' to: 'St Petersburg/Clearwater, FL', and select the date 10/15/2016 by clicking 'Prev' twice (October is two months before December) and click the date '15', and finally search. (For the airport code, you must use parentheses)`
+2. `Book the shortest one-way flight by clicking the button with text 'Book flight for $xxx' where xxx is the price of the ticket.`
+
+Task:
+Book the shortest one-way flight from: MNT to: Islip, NY on 11/05/2016.
+Subtasks:
+1. `Type the flight from: 'MNT' to: 'Islip, NY', and select the date 11/05/2016 by by clicking 'Prev' once (November is one month before December) and click the date '5', and finally search. (For the airport code, you must use parentheses)`
+2. `Book the shortest one-way flight by clicking the button with text 'Book flight for $xxx' where xxx is the price of the ticket.`
+
+Task:
+Book the cheapest one-way flight from: LKE to: Manhattan, KS on 12/12/2016.
+Subtasks:
+1. `Type the flight from: 'LKE' to: 'Manhattan, KS', and select the date 12/12/2016 by clicking the date '12' directly (it is already December), and finally search. (For the airport code, you must use parentheses)`
+2. `Book the cheapest one-way flight by clicking the button with text 'Book flight for $xxx' where xxx is the price of the ticket.`
+
+Task:
+Book the cheapest one-way flight from: HKB to: Decatur, IL on 10/29/2016.
+Subtasks:
+
+OUTPUT:
+1. `Type the flight from: 'HKB' to: 'Decatur, IL', and select the date 10/29/2016 by clicking 'Prev' twice (October is two months before December) and click the date '29', and finally search. (For the airport code, you must use parentheses)`
+2. `Book the cheapest one-way flight by clicking the button with text 'Book flight for $xxx' where xxx is the price of the ticket.`
+------------------------------
+INPUT:
+Extract the depart, arrival, and date.
+
+State:
+<div id="wrap" data-wob_ref="2" data-wob_eps="e0">
+  <div id="query">Book the <span class="bold">cheapest</span> one-way flight from: <span class="bold">Hartford, CT</span> to: <span class="bold">TVC</span> on <span class="bold">10/05/2016</span>.</div>
+  <div id="area" data-wob_ref="3" data-wob_eps="e0">
+    <div id="menu" data-wob_ref="4" data-wob_eps="e0">
+      <h2 id="header-book" data-wob_ref="5" data-wob_eps="e0">Book Your One-Way Flight</h2>
+      <div class="input-container" data-wob_ref="6" data-wob_eps="e0"><input id="flight-from" class="flight-input ui-autocomplete-input" type="text" placeholder="From:" autocomplete="off" data-wob_ref="7" data-wob_eps="e0"></div>
+      <div class="input-container" data-wob_ref="8" data-wob_eps="e0"><input id="flight-to" class="flight-input ui-autocomplete-input" type="text" placeholder="To:" autocomplete="off" data-wob_ref="9" data-wob_eps="e0"></div>
+      <div class="departure-container" data-wob_ref="10" data-wob_eps="e0">
+        <div class="departure-header" data-wob_ref="11" data-wob_eps="e0">Departure Date</div>
+        <div class="input-container" data-wob_ref="12" data-wob_eps="e0"><input id="datepicker" class="flight-input hasDatepicker" type="text" readonly="" data-wob_ref="13" data-wob_eps="e0"></div>
+      </div>
+      <div class="search-container" data-wob_ref="14" data-wob_eps="e0">
+        <button id="search" data-wob_ref="15" data-wob_eps="e0">Search</button>
+      </div>
+    </div>
+  <div id="results" class="hide"></div>
+  </div>
+</div>
+Observation:
+<input id="flight-from" data-wob_ref="7">
+<input id="flight-to" data-wob_ref="9">
+<input id="datepicker" data-wob_ref="13">
+
+State:
+<div id="wrap" data-wob_ref="2" data-wob_eps="e0">
+  <div id="query">Book the <span class="bold">shortest</span> one-way flight from: <span class="bold">Abilene, TX</span> to: <span class="bold">St Petersburg/Clearwater, FL</span> on <span class="bold">10/15/2016</span>.</div>
+  <div id="area" data-wob_ref="3" data-wob_eps="e0">
+    <div id="menu" data-wob_ref="4" data-wob_eps="e0">
+      <h2 id="header-book" data-wob_ref="5" data-wob_eps="e0">Book Your One-Way Flight</h2>
+      <div class="input-container" data-wob_ref="6" data-wob_eps="e0"><input id="flight-from" class="flight-input ui-autocomplete-input" type="text" placeholder="From:" autocomplete="off" data-wob_ref="7" data-wob_eps="e0"></div>
+      <div class="input-container" data-wob_ref="8" data-wob_eps="e0"><input id="flight-to" class="flight-input ui-autocomplete-input" type="text" placeholder="To:" autocomplete="off" data-wob_ref="9" data-wob_eps="e0"></div>
+      <div class="departure-container" data-wob_ref="10" data-wob_eps="e0">
+        <div class="departure-header" data-wob_ref="11" data-wob_eps="e0">Departure Date</div>
+        <div class="input-container" data-wob_ref="12" data-wob_eps="e0"><input id="datepicker" class="flight-input hasDatepicker" type="text" readonly="" data-wob_ref="13" data-wob_eps="e0"></div>
+      </div>
+      <div class="search-container" data-wob_ref="14" data-wob_eps="e0">
+        <button id="search" data-wob_ref="15" data-wob_eps="e0">Search</button>
+      </div>
+    </div>
+  <div id="results" class="hide"></div>
+  </div>
+</div>
+Observation:
+<input id="flight-from" data-wob_ref="7">
+<input id="flight-to" data-wob_ref="9">
+<input id="datepicker" data-wob_ref="13">
+
+State:
+<div id="wrap" data-wob_ref="2" data-wob_eps="e0">
+  <div id="query">Book the <span class="bold">cheapest</span> one-way flight from: <span class="bold">HKB</span> to: <span class="bold">Decatur, IL</span> on <span class="bold">10/29/2016</span>.</div>
+  <div id="area" data-wob_ref="3" data-wob_eps="e0">
+    <div id="menu" data-wob_ref="4" data-wob_eps="e0">
+      <h2 id="header-book" data-wob_ref="5" data-wob_eps="e0">Book Your One-Way Flight</h2>
+      <div class="input-container" data-wob_ref="6" data-wob_eps="e0"><input id="flight-from" class="flight-input ui-autocomplete-input" type="text" placeholder="From:" autocomplete="off" data-wob_ref="7" data-wob_eps="e0"></div>
+      <div class="input-container" data-wob_ref="8" data-wob_eps="e0"><input id="flight-to" class="flight-input ui-autocomplete-input" type="text" placeholder="To:" autocomplete="off" data-wob_ref="9" data-wob_eps="e0"></div>
+      <div class="departure-container" data-wob_ref="10" data-wob_eps="e0">
+        <div class="departure-header" data-wob_ref="11" data-wob_eps="e0">Departure Date</div>
+        <div class="input-container" data-wob_ref="12" data-wob_eps="e0"><input id="datepicker" class="flight-input hasDatepicker" type="text" readonly="" data-wob_ref="13" data-wob_eps="e0"></div>
+      </div>
+      <div class="search-container" data-wob_ref="14" data-wob_eps="e0">
+        <button id="search" data-wob_ref="15" data-wob_eps="e0">Search</button>
+      </div>
+    </div>
+  <div id="results" class="hide"></div>
+  </div>
+</div>
+Observation:
+
+OUTPUT:
+Depart: Hartford, CT
+Arrival: TVC
+Date: 10/05/2016
+
+Depart: Abilene, TX
+Arrival: St Petersburg/Clearwater, FL
+Date: 10/15/2016
+
+Depart: HKB
+Arrival: Decatur, IL
+Date: 10/29/2016
+------------------------------
+INPUT:
+We have an autonomous agent that can perform atomic actions specified by natural language. Here are the available actions:
+1. "type": Type a string via the keyboard.
+2. "press": Press a key on the keyboard, including "enter", "space", "arrowleft", "arrowright", "backspace", "arrowup", and "arrowdown".
+
+Observation:
+<input id="flight-from" data-wob_ref="7">
+<input id="flight-to" data-wob_ref="9">
+<input id="datepicker" data-wob_ref="13">
+Type the flight from: 'Hartford, CT' to: 'TVC', and select the date 10/05/2016 by clicking 'Prev' twice (October is two months before December) and click the date '5', and finally search. (For the airport code, you must use parentheses)
+Plan:
+1. `clickxpath //*[@id='flight-from']`
+2. `type 'Hartford, CT'`
+3. `press arrowdown`
+4. `press enter`
+5. `clickxpath //*[@id='flight-to']`
+6. `type '(TVC)'`
+7. `press arrowdown`
+8. `press enter`
+9. `clickxpath //*[@id='datepicker']`
+10. `clickxpath //*[@title='Prev']`
+11. `clickxpath //*[@title='Prev']`
+12. `clickxpath //a[text()='5']`
+13. `clickxpath //*[@id='search']`
+
+Observation:
+<input id="flight-from" data-wob_ref="7">
+<input id="flight-to" data-wob_ref="9">
+<input id="datepicker" data-wob_ref="13">
+Type the flight from: 'Abilene, TX' to: 'St Petersburg/Clearwater, FL', and select the date 10/15/2016 by clicking 'Prev' twice (October is two months before December) and click the date '15', and finally search. (For the airport code, you must use parentheses)
+Plan:
+1. `clickxpath //*[@id='flight-from']`
+2. `type 'Abilene, TX'`
+3. `press arrowdown`
+4. `press enter`
+5. `clickxpath //*[@id='flight-to']`
+6. `type 'St Petersburg/Clearwater, FL'`
+7. `press arrowdown`
+8. `press enter`
+9. `clickxpath //*[@id='datepicker']`
+10. `clickxpath //*[@title='Prev']`
+11. `clickxpath //*[@title='Prev']`
+12. `clickxpath //a[text()='15']`
+13. `clickxpath //*[@id='search']`
+
+Observation:
+<input id="flight-from" data-wob_ref="7">
+<input id="flight-to" data-wob_ref="9">
+<input id="datepicker" data-wob_ref="13">
+Type the flight from: 'MNT' to: 'Islip, NY', and select the date 11/05/2016 by by clicking 'Prev' once (November is one month before December) and click the date '5', and finally search. (For the airport code, you must use parentheses)
+Plan:
+1. `clickxpath //*[@id='flight-from']`
+2. `type '(MNT)'`
+3. `press arrowdown`
+4. `press enter`
+5. `clickxpath //*[@id='flight-to']`
+6. `type 'Islip, NY'`
+7. `press arrowdown`
+8. `press enter`
+9. `clickxpath //*[@id='datepicker']`
+10. `clickxpath //*[@title='Prev']`
+11. `clickxpath //a[text()='5']`
+12. `clickxpath //*[@id='search']`
+
+Observation:
+<input id="flight-from" data-wob_ref="7">
+<input id="flight-to" data-wob_ref="9">
+<input id="datepicker" data-wob_ref="13">
+Type the flight from: 'LKE' to: 'Manhattan, KS', and select the date 12/12/2016 by clicking the date '12' directly (it is already December), and finally search. (For the airport code, you must use parentheses)
+Plan:
+1. `clickxpath //*[@id='flight-from']`
+2. `type '(LKE)'`
+3. `press arrowdown`
+4. `press enter`
+5. `clickxpath //*[@id='flight-to']`
+6. `type 'Manhattan, KS'`
+7. `press arrowdown`
+8. `press enter`
+9. `clickxpath //*[@id='datepicker']`
+10. `clickxpath //a[text()='12']`
+11. `clickxpath //*[@id='search']`
+
+Observation:
+Depart: Hartford, CT
+Arrival: TVC
+Date: 10/05/2016
+
+Depart: Abilene, TX
+Arrival: St Petersburg/Clearwater, FL
+Date: 10/15/2016
+
+Depart: HKB
+Arrival: Decatur, IL
+Date: 10/29/2016
+Type the flight from: 'HKB' to: 'Decatur, IL', and select the date 10/29/2016 by clicking 'Prev' twice (October is two months before December) and click the date '29', and finally search. (For the airport code, you must use parentheses)
+Plan:
+
+OUTPUT:
+1. `clickxpath //*[@id='flight-from']`
+2. `type '(HKB)'`
+3. `press arrowdown`
+4. `press enter`
+5. `clickxpath //*[@id='flight-to']`
+6. `type 'Decatur, IL'`
+7. `press arrowdown`
+8. `press enter`
+9. `clickxpath //*[@id='datepicker']`
+10. `clickxpath //*[@title='Prev']`
+11. `clickxpath //*[@title='Prev']`
+12. `clickxpath //a[text()='29']`
+13. `clickxpath //*[@id='search']`
+------------------------------

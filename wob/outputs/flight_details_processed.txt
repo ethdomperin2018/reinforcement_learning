@@ -1,0 +1,32 @@
+Google_Flights_url: https://www.google.com/travel/flights/s/fHrefNct8VsQikWbA
+
+Flight Details:
+- Departure: London
+- Destination: Jeddah
+- Departure Date: 10/09/2023
+- Return Date: 10/19/2023
+
+Cheapest Round Trip Flight:
+- Price: PKR 49,880
+- Departure: London Gatwick Airport (LGW)
+- Arrival: King Abdulaziz International Airport (JED)
+- Duration: 13 hr 55 min
+- Total Stops: 1
+
+1st stop:
+- From: London Gatwick Airport (LGW)
+- To: Milan Malpensa Airport (MXP)
+- Airline: easyJet
+- Layover time: 2 hr 30 min
+- Flight Number: U2 8301
+- Legroom: Below average (29 in)
+- Carbon Emissions Estimate: 74 kg
+
+2nd stop:
+- From: Milan Malpensa Airport (MXP)
+- To: King Abdulaziz International Airport (JED)
+- Airline: Wizz Air
+- Layover time: None
+- Flight Number: W6 5691
+- Legroom: Below average (28 in)
+- Carbon Emissions Estimate: 194 kg

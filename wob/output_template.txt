@@ -1,0 +1,28 @@
+filter all the info in a presentable format explained below.
+output should look like the example enclosed in the """ delimeter.
+
+Google_Flights_url :
+"""
+Flight Details:
+- Departure:
+- Destination:
+- Departure Date:
+- Return Date:
+
+Cheapest Round Trip Flight:
+- Price:
+- Departure:
+- Arrival:
+- Duration:
+- Total Stops:
+----------------------------------------------------------------------
+nth stop :
+- From :
+- To :
+- Airline :
+- Layover time in (if present) :
+- Flight Number :
+- Legroom :
+- Carbon Emissions Estimate :
+
+"""

@@ -1,0 +1,14 @@
+setup.py
+miniwob/__init__.py
+miniwob/action.py
+miniwob/environment.py
+miniwob/fields.py
+miniwob/instance.py
+miniwob/reward.py
+miniwob/screenshot.py
+miniwob/state.py
+miniwob/utils.py
+miniwob.egg-info/PKG-INFO
+miniwob.egg-info/SOURCES.txt
+miniwob.egg-info/dependency_links.txt
+miniwob.egg-info/top_level.txt

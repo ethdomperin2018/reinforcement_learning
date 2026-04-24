@@ -1,0 +1,83 @@
+{
+  "google-flights":{
+    "Description":"\"type\": Type a string via the keyboard, \"press\": Press a key on the keyboard, including \"enter\", \"space\", \"tab\", \"click\": Press click.\n",
+    "Specifier":[
+       "Task: Book the cheapest round trip flight of Saudia Airlines from: Hartford, CT to: TVC departing on 10/09/2023 and returning on 15/09/2023.\n State:\n<input type=\"text\"Where from?</input>-- input element index = 0\n<input type=\"text\"Where to?</input>-- input element index = 1\n<input type=\"text\"Departure</input>-- input element index = 2\n<input type=\"text\"Return</input>-- input element index = 3\n"
+      ],
+    "ObsFilterPrefix":[
+       [
+          "You are a web scraping agent which extracts the html elements according to examples"
+       ],
+       [
+          "You are a web scraping agent which filters the list of html elements to pick departure flights according to examples."
+       ],
+       [
+          "You are a web scraping agent which filters the list of html elements to pick departure flights according to examples."
+       ]
+    ],
+    "SubtaskReformation":
+      "You are a subtasker which divides a task into subtasks according to given examples.\n\nTask:\nBook the cheapest round trip flight of Saudia Airlines from Hartford, CT to: TVC departing on 10/09/2023 and returning on 10/15/2023.\nSubtasks:\n1. `Type the flight from: 'Hartford, CT' to: 'TVC', 'type the departure date 10/09/2023', 'type the return date 10/15/2023', and finally 'press tab' and press 'enter'.` \n2. `Select the 'Saudia' Airlines if available.`",
+    "Demonstrations":[
+       [
+          {
+             "State":"<input type=\"text\"Birmingham</input>-- input element index = 0\n<input type=\"text\"Where to?</input>-- input element index = 1\n<input type=\"text\"Departure</input>-- input element index = 2\n<input type=\"text\"Return</input>-- input element index = 3\n<input type=\"text\"Departure</input>-- input element index = 4\n<input type=\"text\"Return</input>-- input element index = 5\n<li> London Oct 23 – 30 1 stop 12 hr 20 min PKR 193,766-- input element index = 6</li-- input element index = 6\n<li> İstanbul Oct 1 – 7 1 stop 10 hr 40 min PKR 115,623-- input element index = 7</li-- input element index = 7\n<li> Paris Sep 23 – 29 1 stop 30 hr 25 min PKR 231,227-- input element index = 8</li-- input element index = 8\n<span> Airlines-- input element = 9</span-- input element index = 9",
+             "Observation":[
+                "<input type=\"text\"Birmingham</input>-- input element index = 0\n<input type=\"text\"Where to?</input>-- input element index = 1\n<input type=\"text\"Departure</input>-- input element index = 2\n<input type=\"text\"Return</input>-- input element index = 3"
+             ],
+             "Reformation":"Type the flight from: 'Hartford, CT' to: 'TVC', type the departure date 10/09/2023, type the return date 15/09/2023",
+             "Plan":"1. `click <input type=\"text\"Where from?</input>-- input element index = 0`\n2. `type 'Hartford, CT'`\n3. `press enter`\n5. `click <input type=\"text\"Where to?</input>-- input element index = 1`\n6. `type '(TVC)'`\n7. `press enter` \n9. `click <input type=\"text\"Departure</input>-- input element index = 2`\n10. `type '10/09/2023'`\n11. `press tab`\n12. `type '10/15/2023'`\n13. `press enter`\n14. `press tab`\n15. `press enter`"
+          },
+         {
+             "State":"<input type=\"text\"Islamabad</input>-- input element index = 0\n<input type=\"text\"Where to?</input>-- input element index = 1\n<input type=\"text\"Departure</input>-- input element index = 2\n<input type=\"text\"Return</input>-- input element index = 3\n<input type=\"text\"Departure</input>-- input element index = 4\n<input type=\"text\"Return</input>-- input element index = 5\n<li> London Oct 23 – 30 1 stop 12 hr 20 min PKR 193,766-- input element index = 6</li-- input element index = 6\n<li> İstanbul Oct 1 – 7 1 stop 10 hr 40 min PKR 115,623-- input element index = 7</li-- input element index = 7\n<li> Paris Sep 23 – 29 1 stop 30 hr 25 min PKR 231,227-- input element index = 8</li-- input element index = 8\n<span> Airlines-- input element = 9</span-- input element index = 9",
+             "Observation":[
+                "<input type=\"text\"Islamabad</input>-- input element index = 0\n<input type=\"text\"Where to?</input>-- input element index = 1\n<input type=\"text\"Departure</input>-- input element index = 2\n<input type=\"text\"Return</input>-- input element index = 3"
+             ],
+             "Reformation":"Type the flight from: `London` to: `Dubai`, `type the departure date 11/08/2023`, `type the return date 11/15/2023`, and finally `press tab` and press `enter`",
+             "Plan":"1. `click <input type=\"text\"Where from?</input>-- input element index = 0`\n2. `type 'London'`\n3. `press enter`\n5. `click <input type=\"text\"Where to?</input>-- input element index = 1`\n6. `type 'Dubai'`\n7. `press enter` \n9. `click <input type=\"text\"Departure</input>-- input element index = 2`\n10. `type '11/08/2023'`\n11. `press tab`\n12. `type '11/15/2023'`\n13. `press enter`\n14. `press tab`\n15. `press enter`"
+          },
+          {
+            "State":"<input type=\"text\"Berlin</input>-- input element index = 0\n<input type=\"text\"Where to?</input>-- input element index = 1\n<input type=\"text\"Departure</input>-- input element index = 2\n<input type=\"text\"Return</input>-- input element index = 3\n<input type=\"text\"Departure</input>-- input element index = 4\n<input type=\"text\"Return</input>-- input element index = 5\n<li> London Oct 23 – 30 1 stop 12 hr 20 min PKR 193,766-- input element index = 6</li-- input element index = 6\n<li> İstanbul Oct 1 – 7 1 stop 10 hr 40 min PKR 115,623-- input element index = 7</li-- input element index = 7\n<li> Paris Sep 23 – 29 1 stop 30 hr 25 min PKR 231,227-- input element index = 8</li-- input element index = 8\n<span> Airlines-- input element = 9</span-- input element index = 9",
+            "Observation":[
+               "<input type=\"text\"Berlin</input>-- input element index = 0\n<input type=\"text\"Where to?</input>-- input element index = 1\n<input type=\"text\"Departure</input>-- input element index = 2\n<input type=\"text\"Return</input>-- input element index = 3"
+            ],
+            "Reformation":"Type the flight from: `London` to: `Dubai`, `type the departure date 11/08/2023`, `type the return date 11/15/2023`, and finally `press tab` and press `enter`",
+            "Plan":"1. `click <input type=\"text\"Where from?</input>-- input element index = 0`\n2. `type 'London'`\n3. `press enter`\n5. `click <input type=\"text\"Where to?</input>-- input element index = 1`\n6. `type 'Dubai'`\n7. `press enter` \n9. `click <input type=\"text\"Departure</input>-- input element index = 2`\n10. `type '11/08/2023'`\n11. `press tab`\n12. `type '11/15/2023'`\n13. `press enter`\n14. `press tab`\n15. `press enter`"
+          },
+          {
+            "State":"<input type=\"text\"Jeddah</input>-- input element index = 0\n<input type=\"text\"Where to?</input>-- input element index = 1\n<input type=\"text\"Departure</input>-- input element index = 2\n<input type=\"text\"Return</input>-- input element index = 3\n<input type=\"text\"Departure</input>-- input element index = 4\n<input type=\"text\"Return</input>-- input element index = 5\n<li> London Oct 23 – 30 1 stop 12 hr 20 min PKR 193,766-- input element index = 6</li-- input element index = 6\n<li> İstanbul Oct 1 – 7 1 stop 10 hr 40 min PKR 115,623-- input element index = 7</li-- input element index = 7\n<li> Paris Sep 23 – 29 1 stop 30 hr 25 min PKR 231,227-- input element index = 8</li-- input element index = 8\n<span> Airlines-- input element = 9</span-- input element index = 9",
+            "Observation":[
+               "<input type=\"text\"Jeddah</input>-- input element index = 0\n<input type=\"text\"Where to?</input>-- input element index = 1\n<input type=\"text\"Departure</input>-- input element index = 2\n<input type=\"text\"Return</input>-- input element index = 3"
+            ],
+            "Reformation":"Type the flight from: `London` to: `Dubai`, `type the departure date 11/08/2023`, `type the return date 11/15/2023`, and finally `press tab` and press `enter`",
+            "Plan":"1. `click <input type=\"text\"Where from?</input>-- input element index = 0`\n2. `type 'London'`\n3. `press enter`\n5. `click <input type=\"text\"Where to?</input>-- input element index = 1`\n6. `type 'Dubai'`\n7. `press enter` \n9. `click <input type=\"text\"Departure</input>-- input element index = 2`\n10. `type '11/08/2023'`\n11. `press tab`\n12. `type '11/15/2023'`\n13. `press enter`\n14. `press tab`\n15. `press enter`"
+          },
+          {
+            "State":"<input type=\"text\"Dubai</input>-- input element index = 0\n<input type=\"text\"Where to?</input>-- input element index = 1\n<input type=\"text\"Departure</input>-- input element index = 2\n<input type=\"text\"Return</input>-- input element index = 3\n<input type=\"text\"Departure</input>-- input element index = 4\n<input type=\"text\"Return</input>-- input element index = 5\n<li> London Oct 23 – 30 1 stop 12 hr 20 min PKR 193,766-- input element index = 6</li-- input element index = 6\n<li> İstanbul Oct 1 – 7 1 stop 10 hr 40 min PKR 115,623-- input element index = 7</li-- input element index = 7\n<li> Paris Sep 23 – 29 1 stop 30 hr 25 min PKR 231,227-- input element index = 8</li-- input element index = 8\n<span> Airlines-- input element = 9</span-- input element index = 9",
+            "Observation":[
+               "<input type=\"text\"Dubai</input>-- input element index = 0\n<input type=\"text\"Where to?</input>-- input element index = 1\n<input type=\"text\"Departure</input>-- input element index = 2\n<input type=\"text\"Return</input>-- input element index = 3"
+            ],
+            "Reformation":"Type the flight from: `London` to: `Dubai`, `type the departure date 11/08/2023`, `type the return date 11/15/2023`, and finally `press tab` and press `enter`",
+            "Plan":"1. `click <input type=\"text\"Where from?</input>-- input element index = 0`\n2. `type 'London'`\n3. `press enter`\n5. `click <input type=\"text\"Where to?</input>-- input element index = 1`\n6. `type 'Dubai'`\n7. `press enter` \n9. `click <input type=\"text\"Departure</input>-- input element index = 2`\n10. `type '11/08/2023'`\n11. `press tab`\n12. `type '11/15/2023'`\n13. `press enter`\n14. `press tab`\n15. `press enter`"
+          }
+       ],
+      [
+          {
+             "State":"<input type=\"text\"Hartford</input>-- input element index = 0\n<input type=\"text\"Traverse City</input>-- input element index = 1\n<input type=\"text\"Departure</input>-- input element index = 2\n<input type=\"text\"Return</input>-- input element index = 3\n<input type=\"text\"Departure</input>-- input element index = 4\n<input type=\"text\"Return</input>-- input element index = 5\n<li> 5:50 AM  –  11:19 AM DeltaOperated by Skywest DBA Delta Connection 5 hr 29 min BDL–TVC 1 stop 2 hr 21 min DTW 151 kg CO2 -28% emissions £501 round trip-- input element index = 90</li-- input element index = 6\n<li> 6:00 AM  –  10:59 AM UnitedOperated by Skywest DBA United Express 4 hr 59 min BDL–TVC 1 stop 1 hr 6 min ORD 211 kg CO2 Avg emissions £501 round trip-- input element index = 91</li-- input element index = 7\n<li> 7:20 AM  –  11:59 AM AmericanOperated by Envoy Air as American Eagle, Air Wisconsin as American Eagle 4 hr 39 min BDL–TVC 1 stop 52 min ORD 265 kg CO2 +27% emissions £709 round trip-- input element index = 92</li-- input element index = 8\n<li> 7:09 PM  –  11:54 AM+1 AmericanOperated by Air Wisconsin as American Eagle 16 hr 45 min BDL–TVC 2 stops CLT, ORD 291 kg CO2 +39% emissions £545 round trip-- input element index = 93</li-- input element index = 93\n<li> 7:09 PM  –  11:54 AM+1 AmericanOperated by Air Wisconsin as American Eagle 16 hr 45 min BDL–TVC 2 stops CLT, ORD 291 kg CO2 +39% emissions £545 round trip-- input element index = 94</li-- input element index = 10\n<span Airlines-- input element=100</span-- input element index=100",
+             "Observation":[
+                "<li> 5:50 AM  –  11:19 AM DeltaOperated by Skywest DBA Delta Connection 5 hr 29 min BDL–TVC 1 stop 2 hr 21 min DTW 151 kg CO2 -28% emissions £501 round trip-- input element index = 90</li-- input element index = 6\n<li> 6:00 AM  –  10:59 AM UnitedOperated by Skywest DBA United Express 4 hr 59 min BDL–TVC 1 stop 1 hr 6 min ORD 211 kg CO2 Avg emissions £501 round trip-- input element index = 91</li-- input element index = 7\n<li> 7:20 AM  –  11:59 AM AmericanOperated by Envoy Air as American Eagle, Air Wisconsin as American Eagle 4 hr 39 min BDL–TVC 1 stop 52 min ORD 265 kg CO2 +27% emissions £709 round trip-- input element index = 92</li-- input element index = 8\n<li> 7:09 PM  –  11:54 AM+1 AmericanOperated by Air Wisconsin as American Eagle 16 hr 45 min BDL–TVC 2 stops CLT, ORD 291 kg CO2 +39% emissions £545 round trip-- input element index = 93</li-- input element index = 9\n<li> 7:09 PM  –  11:54 AM+1 AmericanOperated by Air Wisconsin as American Eagle 16 hr 45 min BDL–TVC 2 stops CLT, ORD 291 kg CO2 +39% emissions £545 round trip-- input element index = 94</li-- input element index = 10\n<span Airlines-- input element=100</span-- input element index=100"
+             ],
+             "Reformation":"Find `Airlines` from list and `click`.",
+             "Plan":"1. `click <span> Arlines-- input element index = 100</li-- input element index = 100`"
+          },
+          {
+             "State":"<input type=\"text\"London</input>-- input element index = 0\n<input type=\"text\"Dubai</input>-- input element index = 1\n<input type=\"text\"Departure</input>-- input element index = 2\n<input type=\"text\"Return</input>-- input element index = 3\n<input type=\"text\"Departure</input>-- input element index = 4\n<input type=\"text\"Return</input>-- input element index = 5\n<li> 7:15 AM  –  9:50 PM Separate tickets booked together 10 hr 35 min LHR–DXB 1 stop 2 hr 30 min VIE 307 kg CO2 £283 round trip-- input element index = 122</li-- input element index = 6\n<li> 7:45 PM  –  9:20 AM+1 Air France 9 hr 35 min LHR–DXB 1 stop 1 hr 35 min CDG 389 kg CO2 £345 round trip-- input element index = 123</li-- input element index = 7\n<li> 9:35 PM  –  8:30 AM+1 British Airways 6 hr 55 min LHR–DXB Nonstop 343 kg CO2 £494 round trip-- input element index = 124</li-- input element index = 8\n<li> 1:55 PM  –  12:50 AM+1 Emirates 6 hr 55 min STN–DXB Nonstop 390 kg CO2 £524 round trip-- input element index = 125</li-- input element index = 9\n<li> 1:05 PM  –  4:20 AM+1 Pegasus 11 hr 15 min STN–SHJ 1 stop 3 hr SAW 335 kg CO2 £294 round trip-- input element index = 126</li-- input element index = 10\n<span Airlines-- input element=100</span-- input element index=100",
+             "Observation":[
+                "<li> 7:15 AM  –  9:50 PM Separate tickets booked together 10 hr 35 min LHR–DXB 1 stop 2 hr 30 min VIE 307 kg CO2 £283 round trip-- input element index = 122</li-- input element index = 6\n<li> 7:45 PM  –  9:20 AM+1 Air France 9 hr 35 min LHR–DXB 1 stop 1 hr 35 min CDG 389 kg CO2 £345 round trip-- input element index = 123</li-- input element index = 7\n<li> 9:35 PM  –  8:30 AM+1 British Airways 6 hr 55 min LHR–DXB Nonstop 343 kg CO2 £494 round trip-- input element index = 124</li-- input element index = 8\n<li> 1:55 PM  –  12:50 AM+1 Emirates 6 hr 55 min STN–DXB Nonstop 390 kg CO2 £524 round trip-- input element index = 125</li-- input element index = 9\n<li> 1:05 PM  –  4:20 AM+1 Pegasus 11 hr 15 min STN–SHJ 1 stop 3 hr SAW 335 kg CO2 £294 round trip-- input element index = 126</li-- input element index = 10\n<span Airlines-- input element=100</span-- input element index=100"
+             ],
+             "Reformation":"Find `Airlines` from list and `click`.",
+             "Plan":"1. `click <span> Arlines-- input element index = 100</li-- input element index = 100`"
+          }
+       ]
+    ]
+  }
+}
